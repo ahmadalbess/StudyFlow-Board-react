@@ -15,10 +15,12 @@ A clean, responsive task and course tracker web application designed to help uni
 - **Containerization:** Docker (Multi-stage build)
 
 ## Repository Structure
-```text
+url vps:--------------------------------------------------
+(6b071ed4a61f3103c04c1e6d-488c18.node-eu-10a1.iximiuz.com)
+----------------------------------------------------------
 StudyFlow-Board-react/
 ├── docs/
-│   ├── screenshots/       # Proof of Docker build, container run, UI, and Git commits
+│   ├── screenshot/       # Proof of Docker build, container run, UI, and Git commits
 │   └── notes.md           # Technical notes and lessons learned
 ├── public/                # Static assets
 ├── src/                   # React source code (App.jsx, App.css, main.jsx)
